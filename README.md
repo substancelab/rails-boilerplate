@@ -13,7 +13,6 @@ A solid foundation for how we want to build Rails applications anno 2026.
 * Flowbite as a UI kit via flowbite-components
 * Rubocop with Substance Lab Style
 * Solid Queue for background jobs
->>>>>>> fc5ff803c697ff3acd4ca1bec4df1a2aa733ac09
 
 ## How to use this repository?
 
