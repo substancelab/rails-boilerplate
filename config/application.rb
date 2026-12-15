@@ -29,5 +29,10 @@ module Boilerplate
     #
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
+
+    # Default to not processing Active Storage variants. If we start accepting
+    # uploads and want to opt in to the security risks implied by processing
+    # variants, we can change this setting.
+    config.active_storage.variant_processor = :disabled
   end
 end
