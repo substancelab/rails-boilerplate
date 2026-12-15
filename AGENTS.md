@@ -39,7 +39,7 @@ The project's linter config is the source of truth. Beyond that, follow these ho
 
 - Use ERB templates.
 - Use [flowbite-components](https://flowbite-components.substancelab.com/) for UI. If no suitable component exists, use styling from [Flowbite](https://flowbite.com/docs/components/).
-- Put local ViewComponents under a `Ui` namespace, without a `Component` suffix: `Ui::Logo`, not `LogoComponent`.
+- Put local ViewComponents under a `UI` namespace, without a `Component` suffix: `UI::Logo`, not `LogoComponent`.
 - Use Hotwire (Turbo + Stimulus) rather than SPAs, and keep JavaScript thin.
 - Put all user-facing text in locale files under `config/locales`; never hardcode copy.
 
