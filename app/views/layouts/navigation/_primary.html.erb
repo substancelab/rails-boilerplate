@@ -1,9 +1,6 @@
 <nav
   id="default-sidebar"
-  class="
-    w-48 h-full transition-transform
-    @container @max-[42rem]:w-16
-  "
+  class="w-48 h-full transition-transform @container @max-[42rem]:w-16"
   aria-label="Sidebar"
 >
   <div
@@ -43,6 +40,7 @@
               />
             </svg>
           <% end %>
+
           <% item.with_label { "Dashboard" } %>
         <% end %>
       </li>
@@ -61,6 +59,7 @@
               Pro
             </span>
           <% end %>
+
           <% item.with_icon do %>
             <svg
               class="w-5 h-5 transition duration-75 group-hover:text-fg-brand"
@@ -80,6 +79,7 @@
               />
             </svg>
           <% end %>
+
           <% item.with_label { "Kanban" } %>
         <% end %>
       </li>
@@ -98,9 +98,13 @@
               2
             </span>
           <% end %>
+
           <% item.with_icon do %>
             <svg
-              class="w-5 h-5 transition duration-75 shrink-0 group-hover:text-fg-brand"
+              class="
+                w-5 h-5 transition duration-75 shrink-0
+                group-hover:text-fg-brand
+              "
               aria-hidden="true"
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -117,6 +121,7 @@
               />
             </svg>
           <% end %>
+
           <% item.with_label { "Inbox" } %>
         <% end %>
       </li>
@@ -130,7 +135,10 @@
           "
         >
           <svg
-            class="w-5 h-5 transition duration-75 shrink-0 group-hover:text-fg-brand"
+            class="
+              w-5 h-5 transition duration-75 shrink-0
+              group-hover:text-fg-brand
+            "
             aria-hidden="true"
             xmlns="http://www.w3.org/2000/svg"
             width="24"
@@ -159,7 +167,10 @@
           "
         >
           <svg
-            class="w-5 h-5 transition duration-75 shrink-0 group-hover:text-fg-brand"
+            class="
+              w-5 h-5 transition duration-75 shrink-0
+              group-hover:text-fg-brand
+            "
             aria-hidden="true"
             xmlns="http://www.w3.org/2000/svg"
             width="24"
@@ -189,7 +200,10 @@
           "
         >
           <svg
-            class="w-5 h-5 transition duration-75 shrink-0 group-hover:text-fg-brand"
+            class="
+              w-5 h-5 transition duration-75 shrink-0
+              group-hover:text-fg-brand
+            "
             aria-hidden="true"
             xmlns="http://www.w3.org/2000/svg"
             width="24"

@@ -521,6 +521,7 @@ DEPENDENCIES
   guard-livereload
   guard-rspec
   guard-rubocop
+  herb
   ostruct
   propshaft
   puma (>= 5.0)
