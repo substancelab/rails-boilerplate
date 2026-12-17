@@ -50,6 +50,10 @@ group :development, :test do
   gem "brakeman", :require => false
 
   gem "factory_bot_rails"
+
+  # Lints and formats ERB templates [https://herb-tools.dev]
+  gem "herb", :require => false
+
   gem "rspec-rails"
   gem "shoulda-matchers"
 
