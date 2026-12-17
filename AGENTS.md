@@ -18,7 +18,7 @@ The project's linter config is the source of truth. Beyond that, follow these ho
 - Use double-quoted strings.
 - Add `# frozen_string_literal: true` to the top of every Ruby file.
 - Use trailing commas in multiline arrays, hashes and argument lists.
-- Use keyword arguments for any method that takes more than one argument.
+- Prefer keyword arguments for application-defined methods that take more than one argument.
 - Prefer readable, searchable method names over shorthands: `translate`, not `t`.
 - Write comments on models and methods as prose describing behaviour, e.g. "Returns true if +self+ is active…".
 
