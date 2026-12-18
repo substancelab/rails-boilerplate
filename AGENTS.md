@@ -33,7 +33,7 @@ The project's linter config is the source of truth. Beyond that, follow these ho
 
 - Keep business logic out of controllers and views. Put it in models or service objects.
 - Prefer dynamic finders: `find_by_slug(slug)` over `find_by(:slug => slug)`.
-- Generate migrations with `rails generate migration`; don't write them by hand. Prefer `change` over `up`/`down`, and mark irreversible migrations with `irreversible!`.
+- Generate migrations with `rails generate migration`; don't write them by hand. Prefer `change` over `up`/`down`. For irreversible migrations, use `up`/`down` and raise `ActiveRecord::IrreversibleMigration` in `down`.
 
 ## Views and frontend
 
