@@ -102,14 +102,14 @@ GEM
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
     crass (1.0.10)
-    cruise (0.3.0)
-    cruise (0.3.0-aarch64-linux-gnu)
-    cruise (0.3.0-aarch64-linux-musl)
-    cruise (0.3.0-arm-linux-gnu)
-    cruise (0.3.0-arm64-darwin)
-    cruise (0.3.0-x86_64-darwin)
-    cruise (0.3.0-x86_64-linux-gnu)
-    cruise (0.3.0-x86_64-linux-musl)
+    cruise (0.5.1)
+    cruise (0.5.1-aarch64-linux-gnu)
+    cruise (0.5.1-aarch64-linux-musl)
+    cruise (0.5.1-arm-linux-gnu)
+    cruise (0.5.1-arm64-darwin)
+    cruise (0.5.1-x86_64-darwin)
+    cruise (0.5.1-x86_64-linux-gnu)
+    cruise (0.5.1-x86_64-linux-musl)
     date (3.6.0)
     debug (1.13.3)
       irb (~> 1.17)
@@ -331,7 +331,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    reactionview (0.6.2)
+    reactionview (0.6.3)
       actionview (>= 7.0)
       cruise (>= 0.3.0)
       herb (>= 0.11.3)
@@ -571,14 +571,14 @@ CHECKSUMS
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   crass (1.0.10) sha256=2265b74cc2ed5ebce23a0253fc51041ed37049bd48ad9669d330fd1b036306f1
-  cruise (0.3.0) sha256=db75b7c589d1746965708bb82433591647ee32d77690fe7c42582352e0851e43
-  cruise (0.3.0-aarch64-linux-gnu) sha256=99c96550a7d2e740212978770d3867837371de335cd866e4755abd34b8428838
-  cruise (0.3.0-aarch64-linux-musl) sha256=a23e5c415f491a3480eff71f1a07692d7fc1bac39a316c04fb3726faec620d87
-  cruise (0.3.0-arm-linux-gnu) sha256=c266461d7ab6422afd8f3504d9b67ebc0db2c2116750d2b4eb32c7103bf42d3e
-  cruise (0.3.0-arm64-darwin) sha256=6bb8bbef2ab7b4103849e1809435aa1922d07ec5e2c766a525626c41682ab5ff
-  cruise (0.3.0-x86_64-darwin) sha256=5dcf048c20cfcaf208cdcdd6ddfd4410acb431ff18a84bd7441bba0c8b8d6b83
-  cruise (0.3.0-x86_64-linux-gnu) sha256=a7bdd7c72307a450a9d37f3c7a90c118230ea6122663b32b8c8e52cad32adfa8
-  cruise (0.3.0-x86_64-linux-musl) sha256=54ed6809f1d476bf99a3043bc256cca0efed8bbc9df93a55f4e49eac2bbcb7f4
+  cruise (0.5.1) sha256=699ce6dc73062389abc3315fee8f50f18af72c3c1cc40316a8a3a7f9b000cb8f
+  cruise (0.5.1-aarch64-linux-gnu) sha256=5dcb25d960f45cbd2374b4bb824a7c299e92efe52c61ea5f46560efa7fcd6277
+  cruise (0.5.1-aarch64-linux-musl) sha256=67653e9ac6ac74499bd897d3a87cefaf99766325651712ec3d99df13d4ddd80d
+  cruise (0.5.1-arm-linux-gnu) sha256=5885e87a2ba2e3c44d84eb479606afb61e2e6a0b6b91d4ac7678a45764dd3a7b
+  cruise (0.5.1-arm64-darwin) sha256=5df93d68f99b8bdede4a082ce1166ea450e44a49e96cf4128f061681f18a4d05
+  cruise (0.5.1-x86_64-darwin) sha256=855311c49047912541a5f163dce67c56236d7b76b5dd1d30653dab626217e1d3
+  cruise (0.5.1-x86_64-linux-gnu) sha256=122d2ae54e07bc1773c88a64e3c2e0e072ca36fb250935d6b56e4b75a32e901a
+  cruise (0.5.1-x86_64-linux-musl) sha256=d2cb77b7813d749c35170a860fe58c67babab8207251768b73115569757540af
   date (3.6.0) sha256=18ac945c4e24ebd93534f8eab8c2fd8c5604b3e977105b3798d62a1e8d27b580
   debug (1.13.3) sha256=21dacdbe35bcfca030f47f3c6c1888f20524e5afbf4195911f295e6e4eb218dd
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
@@ -688,7 +688,7 @@ CHECKSUMS
   rb-inotify (0.11.1) sha256=a0a700441239b0ff18eb65e3866236cd78613d6b9f78fea1f9ac47a85e47be6e
   rbs (4.4.0) sha256=4e33e5fb6735a0a0bae8acc726c34f0cc404c47dd0895ec27c0b317f59b5463a
   rdoc (8.2.0) sha256=c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c
-  reactionview (0.6.2) sha256=1ce90697043b7889ea7b2cad6bacc5bf09f10818cf5a13b12c91d1df04b9de81
+  reactionview (0.6.3) sha256=23f8bdb365dfeb01809813c2f9890e9687c26f8d97fbe5c383c84501d78de4b2
   regexp_parser (2.14.0) sha256=60e5a6d8b164c8d679f4526682ebcba51d6c8e2cd0f372d2999885d46704c476
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   rspec (3.13.2) sha256=206284a08ad798e61f86d7ca3e376718d52c0bc944626b2349266f239f820587
